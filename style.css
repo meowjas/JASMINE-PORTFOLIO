@@ -201,7 +201,7 @@ footer {
     margin: 10px;
 }
 
-.email-link:hover {
-    color: #c084fc;
+.email-link {
+    color: #ff4da6 !important;
+    text-decoration: none;
 }
-
