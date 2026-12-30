@@ -193,3 +193,15 @@ footer {
         padding: 60px 20px;
     }
 }
+
+.email-link {
+    color: #ff4da6;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+.email-link:hover {
+    color: #c084fc;
+}
+
